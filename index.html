@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Faizan | Explore Gallery</title>
+<style>
+:root{--bg:#080d1b;--card:#111a30;--text:#f5f7ff;--muted:#aab5d0;--accent:#8b5cf6;--cyan:#22d3ee}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:radial-gradient(circle at 15% 5%,#20205a 0,transparent 32%),radial-gradient(circle at 90% 25%,#073b52 0,transparent 28%),var(--bg);color:var(--text)}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 7%;position:absolute;top:0;width:100%;z-index:2}.brand{font-weight:900;font-size:25px;letter-spacing:1px}.brand span{color:var(--cyan)}nav a{color:#e5eaff;text-decoration:none;margin-left:25px;font-size:14px}
+.hero{min-height:88vh;display:flex;align-items:center;padding:120px 9% 70px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:390px;height:390px;border-radius:50%;background:linear-gradient(135deg,#8b5cf6aa,#22d3ee66);filter:blur(75px);right:5%;top:20%;z-index:0}.hero-content{max-width:720px;z-index:1}.eyebrow{color:var(--cyan);font-weight:700;letter-spacing:4px;text-transform:uppercase;font-size:12px}.hero h1{font-size:clamp(48px,8vw,88px);line-height:.98;margin:18px 0}.hero h1 span{background:linear-gradient(90deg,#a78bfa,#67e8f9);-webkit-background-clip:text;color:transparent}.hero p{font-size:19px;color:var(--muted);line-height:1.7;max-width:560px}.btn{display:inline-block;border:0;border-radius:999px;padding:15px 25px;background:linear-gradient(100deg,#8b5cf6,#0891b2);color:white;font-weight:800;text-decoration:none;margin-top:18px;cursor:pointer;box-shadow:0 10px 35px #6d5ce755}.hero-note{font-size:12px!important;color:#91a0c2!important;margin-top:15px}
+section{padding:65px 7%}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:28px}.section-head h2{font-size:clamp(30px,5vw,46px);margin:8px 0}.section-head p{color:var(--muted);margin:0}.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.photo{height:280px;border-radius:22px;overflow:hidden;position:relative;background:#17213b;border:1px solid #ffffff18}.photo img{width:100%;height:100%;object-fit:cover;transition:transform .6s}.photo:hover img{transform:scale(1.08)}.photo:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,#050817aa)}.photo span{position:absolute;z-index:1;bottom:18px;left:18px;font-weight:700}
+.upload-box{margin-top:28px;padding:25px;border:1px dashed #65749b;border-radius:22px;background:#ffffff08;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.upload-box p{margin:6px 0;color:var(--muted)}input[type=file]{display:none}.upload-label{display:inline-block;padding:13px 20px;border-radius:999px;background:#e8eaff;color:#10152a;font-weight:800;cursor:pointer}
+footer{text-align:center;padding:35px 15px;color:#9ba8c8;border-top:1px solid #ffffff16}footer strong{color:#dce7ff}
+@media(max-width:800px){.gallery{grid-template-columns:repeat(2,1fr)}nav{padding:18px 5%}nav a{margin-left:12px}.hero{min-height:80vh;padding-left:7%}}@media(max-width:540px){.gallery{grid-template-columns:1fr}.photo{height:260px}.section-head{display:block}.section-head p{margin-top:8px}nav a{font-size:12px;margin-left:8px}.brand{font-size:20px}}
+</style>
+</head>
+<body>
+<nav><div class="brand">FAIZAN<span>.</span></div><div><a href="#home">Home</a><a href="#gallery">Gallery</a></div></nav>
+<header class="hero" id="home"><div class="hero-content">
+<div class="eyebrow">Welcome to my little world</div>
+<h1>Hello Friend,<br><span>How are you?</span></h1>
+<p>Welcome to Faizan's space! Explore beautiful moments, cool vibes and a gallery full of memories. Take a look around and enjoy the journey.</p>
+<a class="btn" href="#gallery">✦ Explore Gallery</a>
+<p class="hero-note">A little corner of the internet, made with good vibes.</p>
+</div></header>
+<section id="gallery"><div class="section-head"><div><div class="eyebrow">The collection</div><h2>Explore Gallery</h2><p>Beautiful views, little moments and big memories.</p></div></div>
+<div class="gallery" id="galleryGrid">
+<div class="photo"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=85" alt="Mountain landscape"><span>Dreamy escapes</span></div>
+<div class="photo"><img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=85" alt="Lake and mountains"><span>Peaceful places</span></div>
+<div class="photo"><img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=900&q=85" alt="Forest lake"><span>Nature vibes</span></div>
+<div class="photo"><img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=900&q=85" alt="Starry night"><span>Night sky</span></div>
+<div class="photo"><img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=900&q=85" alt="Sunrise"><span>Golden mornings</span></div>
+<div class="photo"><img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=85" alt="Beautiful scenery"><span>Wander more</span></div>
+</div>
+<div class="upload-box"><div><strong>Add your own photos 📸</strong><p>Select photos from your computer and they will appear in this gallery.</p></div><label class="upload-label" for="photoUpload">＋ Choose Photos</label><input id="photoUpload" type="file" accept="image/*" multiple></div>
+</section>
+<footer>Made with ✦ by <strong>Faizan</strong> · Keep exploring, keep smiling.</footer>
+<script>
+const picker=document.getElementById('photoUpload');
+const grid=document.getElementById('galleryGrid');
+picker.addEventListener('change',()=>{
+  [...picker.files].forEach(file=>{
+    if(!file.type.startsWith('image/')) return;
+    const url=URL.createObjectURL(file);
+    const card=document.createElement('div');card.className='photo';
+    const img=document.createElement('img');img.src=url;img.alt=file.name;
+    const label=document.createElement('span');label.textContent=file.name.replace(/\.[^/.]+$/,'');
+    card.append(img,label);grid.prepend(card);
+  });
+  picker.value='';
+});
+</script>
+</body>
+</html>
