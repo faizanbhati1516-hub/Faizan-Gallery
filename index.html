@@ -51,5 +51,35 @@ picker.addEventListener('change',()=>{
   picker.value='';
 });
 </script>
+  
+<div id="lightbox" style="display:none; position:fixed; inset:0; background:#000e; z-index:9999; align-items:center; justify-content:center;">
+  <button id="closeLightbox" style="position:absolute;top:20px;right:25px;font-size:30px;color:white;background:none;border:0;cursor:pointer;">✕</button>
+  <img id="lightboxImage" style="max-width:95%;max-height:85vh;object-fit:contain;">
+</div>
+
+<script>
+const lightbox = document.getElementById("lightbox");
+const bigImage = document.getElementById("lightboxImage");
+
+document.getElementById("galleryGrid").addEventListener("click", function(e) {
+  const img = e.target.closest(".photo img");
+  if (!img) return;
+  bigImage.src = img.src;
+  lightbox.style.display = "flex";
+});
+
+document.getElementById("closeLightbox").onclick = function() {
+  lightbox.style.display = "none";
+  bigImage.src = "";
+};
+
+lightbox.onclick = function(e) {
+  if (e.target === lightbox) {
+    lightbox.style.display = "none";
+    bigImage.src = "";
+  }
+};
+</script>
+
 </body>
 </html>
